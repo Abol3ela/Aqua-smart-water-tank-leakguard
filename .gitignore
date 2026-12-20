@@ -1,0 +1,18 @@
+# OS & System Files
+.DS_Store
+Thumbs.db
+
+# Arduino / ESP32 Build Files
+*.bin
+*.elf
+*.hex
+*.map
+build/
+
+# Sensitive Credentials
+secrets.h
+.env
+
+# IDE & Editors
+.vscode/
+.idea/
